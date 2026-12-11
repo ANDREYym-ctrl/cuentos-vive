@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 2: La pequeña linterna tibia">
+  <defs>
+    <linearGradient id="c3s2bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2844"/><stop offset="100%" stop-color="#344970"/>
+    </linearGradient>
+    <radialGradient id="c3s2glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7e2a0" stop-opacity="0.52"/><stop offset="100%" stop-color="#f7e2a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c3s2bg)"/>
+  <circle cx="190" cy="120" r="44" fill="#f5dfa8"/>
+  <circle cx="212" cy="110" r="36" fill="#1e2c4a"/>
+  <g fill="#f7ebc6" opacity="0.9">
+    <circle cx="380" cy="80" r="3.5"/><circle cx="540" cy="115" r="3"/>
+    <circle cx="720" cy="70" r="4"/><circle cx="890" cy="100" r="3.5"/><circle cx="1040" cy="85" r="4"/>
+  </g>
+  <path d="M0 490 Q360 440 720 490 T1200 470 L1200 675 L0 675 Z" fill="#21314a"/>
+  <rect x="0" y="618" width="1200" height="57" fill="#382d28"/>
+  <rect x="0" y="0" width="30" height="675" fill="#382d28" opacity="0.82"/>
+  <rect x="1170" y="0" width="30" height="675" fill="#382d28" opacity="0.82"/>
+  <!-- Tomás encendiendo la linterna tibia -->
+  <g transform="translate(360, 450)">
+    <circle cx="115" cy="82" r="76" fill="url(#c3s2glow)"/>
+    <circle cx="44" cy="40" r="26" fill="#ecc5a3"/>
+    <path d="M20 36 Q44 10 68 36" fill="#4f3728"/>
+    <rect x="22" y="66" width="44" height="104" rx="14" fill="#b87654"/>
+    <rect x="104" y="70" width="24" height="32" rx="6" fill="#f3d485" stroke="#9e7234" stroke-width="2.5"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 1: Victoria sale de paseo con Coni y Nahomi">
+  <rect width="1200" height="675" fill="#e1f4ff"/>
+  <circle cx="145" cy="105" r="48" fill="#ffd95a" stroke="#e4a92c" stroke-width="5"/>
+  <path d="M0 390 Q360 355 720 390 T1200 370 L1200 675 L0 675 Z" fill="#8ed680"/>
+  <!-- Casita infantil atrás -->
+  <g transform="translate(880, 225)">
+    <rect x="20" y="65" width="150" height="115" rx="8" fill="#fff3d6" stroke="#c28e5b" stroke-width="4"/>
+    <polygon points="4,70 95,8 186,70" fill="#f07c67" stroke="#a64f3e" stroke-width="4"/>
+    <rect x="75" y="120" width="40" height="60" rx="5" fill="#a86a3d"/>
+  </g>
+  <!-- Victoria caminando feliz -->
+  <g transform="translate(460, 290)">
+    <circle cx="50" cy="46" r="30" fill="#f7cfb0" stroke="#5c3a25" stroke-width="4"/>
+    <path d="M20 44 Q50 4 80 44" fill="#5c3824"/>
+    <circle cx="40" cy="44" r="3.8" fill="#3a2417"/><circle cx="60" cy="44" r="3.8" fill="#3a2417"/>
+    <path d="M40 58 Q50 67 60 58" fill="none" stroke="#c45c4c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M30 78 L70 78 L86 168 L14 168 Z" fill="#f27d6b" stroke="#5c3a25" stroke-width="4"/>
+    <line x1="36" y1="168" x2="36" y2="210" stroke="#5c3a25" stroke-width="7" stroke-linecap="round"/>
+    <line x1="64" y1="168" x2="64" y2="210" stroke="#5c3a25" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- Coni ágil adelante -->
+  <g transform="translate(680, 425)">
+    <rect x="18" y="22" width="68" height="38" rx="16" fill="#b9c0c7" stroke="#555c63" stroke-width="4"/>
+    <circle cx="92" cy="22" r="22" fill="#c7cdd4" stroke="#555c63" stroke-width="4"/>
+    <path d="M105 26 Q122 23 128 31 M105 32 Q120 36 126 42" fill="none" stroke="#f2f5f8" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="98" cy="18" r="3.5" fill="#2c3136"/>
+    <line x1="30" y1="58" x2="22" y2="82" stroke="#555c63" stroke-width="7" stroke-linecap="round"/>
+    <line x1="74" y1="58" x2="84" y2="80" stroke="#555c63" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- Nahomi cuidando y olfateando flores cerca -->
+  <g transform="translate(240, 420)">
+    <rect x="22" y="22" width="98" height="48" rx="22" fill="#9e623c" stroke="#51311d" stroke-width="4"/>
+    <ellipse cx="62" cy="44" rx="18" ry="12" fill="#fffaf4"/>
+    <circle cx="122" cy="28" r="26" fill="#9e623c" stroke="#51311d" stroke-width="4"/>
+    <ellipse cx="132" cy="36" rx="13" ry="9" fill="#fffaf4"/>
+    <circle cx="126" cy="22" r="3.8" fill="#2b1b12"/>
+    <line x1="42" y1="68" x2="42" y2="94" stroke="#9e623c" stroke-width="10" stroke-linecap="round"/>
+    <line x1="42" y1="86" x2="42" y2="96" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+    <line x1="98" y1="68" x2="98" y2="94" stroke="#9e623c" stroke-width="10" stroke-linecap="round"/>
+    <line x1="98" y1="86" x2="98" y2="96" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <circle cx="395" cy="500" r="14" fill="#ff8ba7"/><circle cx="395" cy="500" r="5" fill="#ffd95a"/>
+</svg>

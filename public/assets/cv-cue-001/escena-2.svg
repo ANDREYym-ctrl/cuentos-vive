@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 2: La lluvia va mermando entre árboles y cercas de madera">
+  <defs>
+    <linearGradient id="c1s2sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c3d7df"/>
+      <stop offset="100%" stop-color="#ecead9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c1s2sky)"/>
+  <g fill="#f7f5ee" opacity="0.78">
+    <ellipse cx="340" cy="118" rx="150" ry="38"/>
+    <ellipse cx="860" cy="112" rx="145" ry="36"/>
+  </g>
+  <!-- Pocas gotitas mermando -->
+  <g stroke="#89aec4" stroke-width="2.5" stroke-linecap="round" opacity="0.45">
+    <line x1="340" y1="175" x2="334" y2="204"/>
+    <line x1="590" y1="190" x2="585" y2="218"/>
+    <line x1="840" y1="170" x2="835" y2="198"/>
+  </g>
+  <!-- Prado y árboles -->
+  <path d="M0 415 Q320 355 640 405 T1200 385 L1200 675 L0 675 Z" fill="#779665"/>
+  <rect x="175" y="210" width="38" height="250" rx="10" fill="#5e422e"/>
+  <circle cx="194" cy="185" r="95" fill="#759b5c"/>
+  <rect x="960" y="220" width="36" height="235" rx="10" fill="#5e422e"/>
+  <circle cx="978" cy="195" r="88" fill="#82a566"/>
+  <!-- Cerca de madera campesina -->
+  <g stroke="#7a573d" stroke-width="12" stroke-linecap="round">
+    <line x1="80" y1="455" x2="1120" y2="440"/>
+    <line x1="80" y1="498" x2="1120" y2="485"/>
+    <line x1="160" y1="420" x2="160" y2="540"/>
+    <line x1="390" y1="415" x2="390" y2="538"/>
+    <line x1="620" y1="415" x2="620" y2="536"/>
+    <line x1="850" y1="410" x2="850" y2="534"/>
+    <line x1="1060" y1="408" x2="1060" y2="532"/>
+  </g>
+</svg>

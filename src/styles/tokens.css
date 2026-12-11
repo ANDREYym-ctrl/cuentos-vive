@@ -1,0 +1,38 @@
+:root {
+  /* Paleta cálida Light Mode (RN-01, RNF-07) */
+  --cv-bg-parchment: #fdf9f2;
+  --cv-surface-card: #fffdf9;
+  --cv-surface-soft: #f6efe2;
+  --cv-surface-accent: #f3e6cf;
+
+  --cv-ink-primary: #2f261e;
+  --cv-ink-secondary: #5c4e41;
+  --cv-ink-muted: #78695a;
+
+  --cv-accent-warm: #b56b38;
+  --cv-accent-warm-strong: #965226;
+  --cv-accent-sage: #4d7556;
+  --cv-accent-sage-soft: #e6f0e8;
+  --cv-accent-sky: #3d6b8a;
+  --cv-accent-sky-soft: #e6f0f7;
+  --cv-accent-night: #2c4168;
+  --cv-accent-night-soft: #e9eef7;
+
+  --cv-border-soft: #e8dcc8;
+  --cv-border-strong: #d4c1a3;
+
+  /* Tipografía legible para lectura en voz alta */
+  --cv-font-sans: 'Segoe UI', 'Nunito', 'Trebuchet MS', system-ui, -apple-system, sans-serif;
+  --cv-font-serif: 'Georgia', 'Iowan Old Style', 'Palatino Linotype', serif;
+
+  /* Espaciado generoso y áreas táctiles amplias (RNF-01, RNF-03) */
+  --cv-touch-min: 52px;
+  --cv-radius-sm: 12px;
+  --cv-radius-md: 18px;
+  --cv-radius-lg: 26px;
+  --cv-shadow-soft: 0 8px 24px rgba(74, 52, 31, 0.07);
+  --cv-shadow-card: 0 4px 14px rgba(74, 52, 31, 0.06);
+
+  /* Transiciones suaves sin destellos rápidos (RN-01) */
+  --cv-transition-calm: 280ms ease;
+}

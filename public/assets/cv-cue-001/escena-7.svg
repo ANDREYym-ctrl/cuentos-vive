@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 7: Las flores del jardín abren sus pétalos al sol">
+  <defs>
+    <linearGradient id="c1s7bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2e7f2"/>
+      <stop offset="55%" stop-color="#f9e8be"/>
+      <stop offset="100%" stop-color="#f0d9ab"/>
+    </linearGradient>
+    <filter id="softBrush7"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c1s7bg)"/>
+  <!-- Rayos suaves impresionistas -->
+  <g filter="url(#softBrush7)" opacity="0.42">
+    <circle cx="880" cy="145" r="125" fill="#fae096"/>
+    <ellipse cx="320" cy="130" rx="180" ry="38" fill="#fffaf0"/>
+    <ellipse cx="640" cy="195" rx="140" ry="26" fill="#fbe7b2"/>
+  </g>
+  <circle cx="880" cy="145" r="70" fill="#f7cf74" opacity="0.9"/>
+  <!-- Prado pictórico con pinceladas suaves sin contornos negros -->
+  <path d="M0 390 Q340 325 700 385 T1200 365 L1200 675 L0 675 Z" fill="#84a66a"/>
+  <path d="M0 465 Q410 415 820 465 T1200 445 L1200 675 L0 675 Z" fill="#6f9358"/>
+  <!-- Jardín florido abriendo pétalos al sol -->
+  <g>
+    <path d="M290 560 Q285 495 296 435" fill="none" stroke="#537843" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="296" cy="422" r="32" fill="#f6c963" opacity="0.92"/>
+    <circle cx="296" cy="422" r="12" fill="#9a6434"/>
+
+    <path d="M415 585 Q422 520 412 460" fill="none" stroke="#537843" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="412" cy="448" r="28" fill="#f8dfa1" opacity="0.94"/>
+    <circle cx="412" cy="448" r="10" fill="#9a6434"/>
+
+    <path d="M685 570 Q690 510 682 455" fill="none" stroke="#537843" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="682" cy="444" r="30" fill="#f3be61" opacity="0.92"/>
+    <circle cx="682" cy="444" r="11" fill="#8f5b2e"/>
+
+    <path d="M845 550 Q840 490 848 438" fill="none" stroke="#537843" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="848" cy="426" r="26" fill="#fae5b0" opacity="0.94"/>
+    <circle cx="848" cy="426" r="9" fill="#9a6434"/>
+  </g>
+</svg>

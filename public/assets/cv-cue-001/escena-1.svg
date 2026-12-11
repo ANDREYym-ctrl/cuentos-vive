@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 1: Finquita de Boyacá bajo llovizna suave">
+  <defs>
+    <linearGradient id="c1s1sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b4cad6"/>
+      <stop offset="100%" stop-color="#dfe6de"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c1s1sky)"/>
+  <!-- Nubes pictóricas -->
+  <g fill="#f3f2ec" opacity="0.82">
+    <ellipse cx="290" cy="110" rx="160" ry="44"/>
+    <ellipse cx="830" cy="100" rx="180" ry="46"/>
+  </g>
+  <!-- Montañas y prado boyacense -->
+  <path d="M0 390 Q280 300 580 370 T1200 345 L1200 675 L0 675 Z" fill="#7c9a6c"/>
+  <path d="M0 465 Q340 410 710 460 T1200 440 L1200 675 L0 675 Z" fill="#638254"/>
+  <!-- Finquita estilo Boyacá -->
+  <g transform="translate(650, 290)">
+    <rect x="24" y="68" width="240" height="132" rx="4" fill="#f7f2e7" stroke="#cfc1a9" stroke-width="4"/>
+    <polygon points="0,72 144,4 288,72" fill="#b46342"/>
+    <rect x="116" y="128" width="44" height="72" rx="3" fill="#466847"/>
+    <rect x="52" y="108" width="38" height="34" rx="3" fill="#466847"/>
+    <rect x="192" y="108" width="38" height="34" rx="3" fill="#466847"/>
+  </g>
+  <!-- Ramas con hojas verdes en primer plano -->
+  <path d="M0 295 Q190 245 390 295" fill="none" stroke="#5c402c" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#6f9c58">
+    <ellipse cx="145" cy="245" rx="46" ry="20" transform="rotate(-20 145 245)"/>
+    <ellipse cx="245" cy="238" rx="50" ry="22" transform="rotate(14 245 238)"/>
+    <ellipse cx="335" cy="264" rx="44" ry="18" transform="rotate(-14 335 264)"/>
+  </g>
+  <!-- Llovizna suave -->
+  <g stroke="#7ca4bc" stroke-width="3" stroke-linecap="round" opacity="0.62">
+    <line x1="180" y1="150" x2="170" y2="195"/>
+    <line x1="280" y1="175" x2="270" y2="215"/>
+    <line x1="450" y1="160" x2="440" y2="205"/>
+    <line x1="740" y1="150" x2="730" y2="195"/>
+    <line x1="880" y1="170" x2="870" y2="212"/>
+    <line x1="1010" y1="155" x2="1000" y2="198"/>
+  </g>
+</svg>

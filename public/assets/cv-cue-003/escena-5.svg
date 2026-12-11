@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 5: La nube bajita escucha en silencio">
+  <rect width="1200" height="675" fill="#223354"/>
+  <circle cx="980" cy="125" r="46" fill="#f5dfa8"/>
+  <circle cx="958" cy="115" r="38" fill="#223354"/>
+  <g fill="#f7ebc6" opacity="0.88">
+    <circle cx="190" cy="95" r="3.5"/><circle cx="410" cy="72" r="4"/><circle cx="670" cy="92" r="3.5"/>
+  </g>
+  <!-- Nube bajita flotando serena frente a la ventana -->
+  <g transform="translate(560, 260)">
+    <ellipse cx="95" cy="56" rx="90" ry="34" fill="#f6f2e7"/>
+    <circle cx="58" cy="36" r="36" fill="#f6f2e7"/><circle cx="110" cy="28" r="42" fill="#f6f2e7"/>
+    <circle cx="152" cy="46" r="28" fill="#f6f2e7"/>
+    <circle cx="80" cy="52" r="3.5" fill="#3a4c6b"/><circle cx="114" cy="52" r="3.5" fill="#3a4c6b"/>
+    <path d="M88 64 Q97 72 106 64" fill="none" stroke="#3a4c6b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M0 495 Q360 445 720 495 T1200 475 L1200 675 L0 675 Z" fill="#1d2c44"/>
+  <rect x="0" y="618" width="1200" height="57" fill="#382d28"/>
+  <g transform="translate(335, 455)">
+    <circle cx="44" cy="38" r="24" fill="#ecc5a3"/>
+    <path d="M22 34 Q44 10 66 34" fill="#4f3728"/>
+    <rect x="24" y="62" width="40" height="100" rx="14" fill="#b87654"/>
+  </g>
+</svg>

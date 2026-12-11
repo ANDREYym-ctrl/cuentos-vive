@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 1: Cae la noche en la ventana">
+  <defs>
+    <linearGradient id="c3s1bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2844"/><stop offset="100%" stop-color="#33486e"/>
+    </linearGradient>
+    <radialGradient id="c3s1moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7e6b7" stop-opacity="0.3"/><stop offset="100%" stop-color="#f7e6b7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c3s1bg)"/>
+  <circle cx="200" cy="130" r="110" fill="url(#c3s1moon)"/>
+  <circle cx="200" cy="130" r="46" fill="#f5dfa8"/>
+  <circle cx="222" cy="118" r="38" fill="#1d2c4a"/>
+  <g fill="#f7ebc6" opacity="0.85">
+    <circle cx="450" cy="95" r="3.5"/><circle cx="710" cy="80" r="4"/><circle cx="960" cy="115" r="3.5"/>
+  </g>
+  <path d="M0 490 Q360 440 720 490 T1200 470 L1200 675 L0 675 Z" fill="#21314a"/>
+  <rect x="0" y="618" width="1200" height="57" fill="#382d28"/>
+  <rect x="0" y="0" width="30" height="675" fill="#382d28" opacity="0.82"/>
+  <rect x="1170" y="0" width="30" height="675" fill="#382d28" opacity="0.82"/>
+  <!-- Tomás mirando tranquilo por la ventana -->
+  <g transform="translate(360, 455)">
+    <circle cx="44" cy="40" r="26" fill="#ecc5a3"/>
+    <path d="M20 36 Q44 10 68 36" fill="#4f3728"/>
+    <rect x="22" y="66" width="44" height="100" rx="14" fill="#b87654"/>
+  </g>
+</svg>

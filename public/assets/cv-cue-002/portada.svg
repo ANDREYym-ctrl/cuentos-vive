@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Portada El puente de madera o la orilla del río">
+  <rect width="1200" height="675" fill="#dff3ff"/>
+  <circle cx="155" cy="120" r="56" fill="#ffd95a" stroke="#e5a92b" stroke-width="5"/>
+  <g stroke="#f0b636" stroke-width="6" stroke-linecap="round">
+    <line x1="155" y1="36" x2="155" y2="54"/><line x1="155" y1="186" x2="155" y2="204"/>
+    <line x1="70" y1="120" x2="90" y2="120"/><line x1="220" y1="120" x2="240" y2="120"/>
+  </g>
+  <g fill="#ffffff" stroke="#b5d8ee" stroke-width="4">
+    <circle cx="840" cy="115" r="34"/><circle cx="888" cy="105" r="42"/><circle cx="934" cy="118" r="32"/>
+  </g>
+  <path d="M0 390 Q320 350 640 395 T1200 370 L1200 675 L0 675 Z" fill="#8ad47b"/>
+  <path d="M700 420 C820 480 940 555 1070 675 L1200 675 L1200 430 C1050 405 880 400 700 420 Z" fill="#68bef2"/>
+  <path d="M675 435 Q870 345 1070 430" fill="none" stroke="#a66838" stroke-width="24" stroke-linecap="round"/>
+  <path d="M700 400 Q870 322 1040 395" fill="none" stroke="#c8864e" stroke-width="10" stroke-linecap="round"/>
+  <!-- Victoria -->
+  <g transform="translate(335, 310)">
+    <circle cx="52" cy="48" r="32" fill="#f7cfb0" stroke="#5c3a25" stroke-width="4"/>
+    <path d="M20 45 Q52 4 84 45" fill="#5c3824"/>
+    <circle cx="42" cy="46" r="4" fill="#3a2417"/><circle cx="62" cy="46" r="4" fill="#3a2417"/>
+    <path d="M42 60 Q52 70 62 60" fill="none" stroke="#c45c4c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M30 82 L74 82 L90 175 L14 175 Z" fill="#f27d6b" stroke="#5c3a25" stroke-width="4"/>
+    <line x1="38" y1="175" x2="38" y2="218" stroke="#5c3a25" stroke-width="7" stroke-linecap="round"/>
+    <line x1="66" y1="175" x2="66" y2="218" stroke="#5c3a25" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- Coni: mini schnauzer gris claro con bigotes marcados, ágil adelante -->
+  <g transform="translate(555, 445)">
+    <rect x="20" y="24" width="72" height="40" rx="18" fill="#b9c0c7" stroke="#555c63" stroke-width="4"/>
+    <circle cx="96" cy="24" r="24" fill="#c7cdd4" stroke="#555c63" stroke-width="4"/>
+    <polygon points="80,6 88,-14 98,6" fill="#9ea6ae" stroke="#555c63" stroke-width="3"/>
+    <polygon points="98,6 108,-12 115,8" fill="#9ea6ae" stroke="#555c63" stroke-width="3"/>
+    <path d="M110 29 Q128 26 134 34 M110 35 Q126 39 132 46" fill="none" stroke="#f2f5f8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="104" cy="20" r="3.5" fill="#2c3136"/><circle cx="118" cy="26" r="4" fill="#2c3136"/>
+    <line x1="34" y1="62" x2="26" y2="88" stroke="#555c63" stroke-width="7" stroke-linecap="round"/>
+    <line x1="78" y1="62" x2="88" y2="86" stroke="#555c63" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- Nahomi: pitbull Staffordshire café con manchas y botines blancos -->
+  <g transform="translate(135, 440)">
+    <rect x="24" y="24" width="102" height="50" rx="24" fill="#9e623c" stroke="#51311d" stroke-width="4"/>
+    <ellipse cx="64" cy="46" rx="20" ry="13" fill="#fffaf4"/>
+    <circle cx="126" cy="30" r="28" fill="#9e623c" stroke="#51311d" stroke-width="4"/>
+    <ellipse cx="136" cy="38" rx="14" ry="10" fill="#fffaf4"/>
+    <ellipse cx="112" cy="10" rx="10" ry="16" fill="#824c2b" transform="rotate(-25 112 10)"/>
+    <circle cx="130" cy="24" r="4" fill="#2b1b12"/><circle cx="146" cy="32" r="4.5" fill="#2b1b12"/>
+    <line x1="44" y1="72" x2="44" y2="98" stroke="#9e623c" stroke-width="11" stroke-linecap="round"/>
+    <line x1="44" y1="90" x2="44" y2="100" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <line x1="104" y1="72" x2="104" y2="98" stroke="#9e623c" stroke-width="11" stroke-linecap="round"/>
+    <line x1="104" y1="90" x2="104" y2="100" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 4: Mariposa naranja desde lo alto del puente">
+  <rect width="1200" height="675" fill="#dff3ff"/>
+  <path d="M0 490 Q600 440 1200 490 L1200 675 L0 675 Z" fill="#68bef2"/>
+  <path d="M40 430 Q600 290 1160 430" fill="none" stroke="#a66838" stroke-width="34" stroke-linecap="round"/>
+  <!-- Mariposa naranja grande y alegre -->
+  <g transform="translate(570, 215)">
+    <ellipse cx="0" cy="0" rx="28" ry="20" fill="#ff9f43" stroke="#cc6e1c" stroke-width="3"/>
+    <ellipse cx="44" cy="0" rx="28" ry="20" fill="#ff9f43" stroke="#cc6e1c" stroke-width="3"/>
+    <rect x="18" y="-18" width="8" height="38" rx="4" fill="#5c3a25"/>
+  </g>
+  <!-- Victoria mirando arriba -->
+  <g transform="translate(425, 250)">
+    <circle cx="48" cy="44" r="28" fill="#f7cfb0" stroke="#5c3a25" stroke-width="4"/>
+    <path d="M20 42 Q48 4 76 42" fill="#5c3824"/>
+    <path d="M28 72 L68 72 L80 150 L16 150 Z" fill="#f27d6b" stroke="#5c3a25" stroke-width="4"/>
+  </g>
+  <g transform="translate(690, 315)">
+    <rect x="16" y="20" width="64" height="34" rx="15" fill="#b9c0c7" stroke="#555c63" stroke-width="4"/>
+    <circle cx="84" cy="20" r="20" fill="#c7cdd4" stroke="#555c63" stroke-width="4"/>
+    <path d="M96 24 Q112 22 118 28" fill="none" stroke="#f2f5f8" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(245, 315)">
+    <rect x="20" y="20" width="88" height="42" rx="20" fill="#9e623c" stroke="#51311d" stroke-width="4"/>
+    <circle cx="110" cy="26" r="23" fill="#9e623c" stroke="#51311d" stroke-width="4"/>
+    <line x1="38" y1="62" x2="38" y2="78" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <line x1="86" y1="62" x2="86" y2="78" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

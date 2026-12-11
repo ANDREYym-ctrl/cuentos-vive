@@ -1,0 +1,34 @@
+/* Temas suaves específicos por cuento (manteniendo legibilidad cálida) */
+
+.cv-theme-painterly-calm {
+  --story-accent: #567d57;
+  --story-accent-soft: #ebf3ea;
+  --story-border: #d5e2d0;
+  --story-canvas-bg: #f8f5ec;
+}
+
+.cv-theme-child-drawing {
+  --story-accent: #c96446;
+  --story-accent-soft: #fdf0e8;
+  --story-border: #f0d6c6;
+  --story-canvas-bg: #fffaf2;
+}
+
+.cv-theme-night-crayon {
+  --story-accent: #314873;
+  --story-accent-soft: #eaeff7;
+  --story-border: #cdd7e8;
+  --story-canvas-bg: #f6f7fb;
+}
+
+/* Preferencia de movimiento reducido respetada estrictamente */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 4: Tierra húmeda en tonos café oscuro y tibio">
+  <defs>
+    <linearGradient id="c1s4sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d7e6de"/>
+      <stop offset="100%" stop-color="#f5e9ce"/>
+    </linearGradient>
+    <linearGradient id="darkEarth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#563926"/>
+      <stop offset="55%" stop-color="#452c1d"/>
+      <stop offset="100%" stop-color="#332014"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c1s4sky)"/>
+  <path d="M0 340 Q320 285 680 335 T1200 320 L1200 675 L0 675 Z" fill="#779662"/>
+  <!-- Primer plano amplio de tierra café oscuro -->
+  <path d="M370 345 C295 450 205 555 85 675 L1115 675 C990 555 895 450 825 345 Z" fill="url(#darkEarth)"/>
+  <!-- Pinceladas suaves de textura en tierra y hojas caídas -->
+  <g fill="#6b4a33" opacity="0.5">
+    <ellipse cx="450" cy="485" rx="75" ry="18"/>
+    <ellipse cx="745" cy="535" rx="88" ry="20"/>
+    <ellipse cx="595" cy="595" rx="110" ry="22"/>
+  </g>
+  <g>
+    <ellipse cx="490" cy="460" rx="26" ry="11" fill="#e2b455" transform="rotate(-15 490 460)"/>
+    <ellipse cx="710" cy="510" rx="24" ry="10" fill="#89aa64" transform="rotate(20 710 510)"/>
+    <ellipse cx="620" cy="560" rx="28" ry="12" fill="#e6ba5e" transform="rotate(-8 620 560)"/>
+  </g>
+</svg>

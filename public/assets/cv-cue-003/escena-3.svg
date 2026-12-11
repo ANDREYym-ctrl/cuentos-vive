@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 3: Búsqueda tranquila de la nube bajita">
+  <defs>
+    <linearGradient id="c3s3bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2742"/><stop offset="100%" stop-color="#354a70"/>
+    </linearGradient>
+    <radialGradient id="c3s3glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7e2a0" stop-opacity="0.48"/><stop offset="100%" stop-color="#f7e2a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c3s3bg)"/>
+  <!-- Franja superior segura: luna, estrellas, nube alta y estrella fugaz (y < 185) -->
+  <circle cx="165" cy="110" r="42" fill="#f5dfa8"/>
+  <circle cx="186" cy="99" r="35" fill="#1d2b48"/>
+  <g fill="#f7ebc6" opacity="0.88">
+    <circle cx="350" cy="72" r="3.5"/><circle cx="515" cy="58" r="4"/>
+    <circle cx="725" cy="88" r="3.5"/><circle cx="890" cy="65" r="4"/><circle cx="1075" cy="96" r="3.5"/>
+  </g>
+  <line x1="900" y1="152" x2="1035" y2="112" stroke="#f5e3b3" stroke-width="3.2" stroke-linecap="round" opacity="0.78"/>
+  <circle cx="1035" cy="112" r="4.5" fill="#f9ecc8"/>
+  <g fill="#cfd9e8" opacity="0.3">
+    <ellipse cx="565" cy="135" rx="95" ry="24"/>
+    <ellipse cx="620" cy="126" rx="64" ry="20"/>
+  </g>
+  <!-- Franja media libre (y: 230..360) para la nube bajita aleatoria -->
+  <path d="M0 495 Q360 445 720 495 T1200 475 L1200 675 L0 675 Z" fill="#21314a"/>
+  <g fill="#19263c">
+    <polygon points="110,510 145,435 180,510"/>
+    <polygon points="175,518 205,455 235,518"/>
+  </g>
+  <rect x="0" y="618" width="1200" height="57" fill="#382d28"/>
+  <rect x="0" y="0" width="30" height="675" fill="#382d28" opacity="0.82"/>
+  <rect x="1170" y="0" width="30" height="675" fill="#382d28" opacity="0.82"/>
+  <g transform="translate(310, 455)">
+    <circle cx="110" cy="78" r="68" fill="url(#c3s3glow)"/>
+    <circle cx="42" cy="38" r="24" fill="#ecc5a3"/>
+    <path d="M20 34 Q42 10 64 34" fill="#4f3728"/>
+    <rect x="22" y="62" width="40" height="100" rx="14" fill="#b87654"/>
+    <rect x="98" y="68" width="22" height="30" rx="5" fill="#f3d485" stroke="#9e7234" stroke-width="2.5"/>
+  </g>
+</svg>

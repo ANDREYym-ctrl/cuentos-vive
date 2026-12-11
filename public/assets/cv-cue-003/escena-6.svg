@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 6: Abrazos sin palabras">
+  <rect width="1200" height="675" fill="#233456"/>
+  <circle cx="965" cy="130" r="48" fill="#f5dfa8"/>
+  <circle cx="944" cy="118" r="40" fill="#233456"/>
+  <g fill="#f7ebc6" opacity="0.88">
+    <circle cx="210" cy="95" r="4"/><circle cx="460" cy="75" r="3.5"/><circle cx="715" cy="98" r="4"/>
+  </g>
+  <!-- Nube bajita descansando cerquita -->
+  <g transform="translate(650, 290)">
+    <ellipse cx="88" cy="52" rx="84" ry="32" fill="#f6f2e7"/>
+    <circle cx="52" cy="32" r="34" fill="#f6f2e7"/><circle cx="102" cy="24" r="40" fill="#f6f2e7"/>
+    <path d="M72 52 Q86 62 100 52" fill="none" stroke="#3a4c6b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M0 495 Q600 445 1200 495 L1200 675 L0 675 Z" fill="#1d2b43"/>
+  <rect x="0" y="618" width="1200" height="57" fill="#382d28"/>
+  <!-- Tomás con la mano en el corazón -->
+  <g transform="translate(425, 420)">
+    <circle cx="54" cy="46" r="30" fill="#ecc5a3"/>
+    <path d="M26 42 Q54 12 82 42" fill="#4f3728"/>
+    <rect x="28" y="76" width="52" height="122" rx="18" fill="#b87654"/>
+    <circle cx="54" cy="114" r="10" fill="#f5d988" opacity="0.85"/>
+  </g>
+</svg>

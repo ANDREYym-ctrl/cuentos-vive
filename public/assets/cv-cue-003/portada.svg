@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Portada La linterna de Tomás y la nube bajita">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2742"/>
+      <stop offset="68%" stop-color="#2a3e63"/>
+      <stop offset="100%" stop-color="#364c73"/>
+    </linearGradient>
+    <radialGradient id="p3glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7e2a0" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#f7e2a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#p3bg)"/>
+  <circle cx="175" cy="120" r="52" fill="#f5dfa8"/>
+  <circle cx="198" cy="108" r="44" fill="#1e2d4c"/>
+  <g fill="#f7ebc6" opacity="0.9">
+    <circle cx="410" cy="85" r="4"/><circle cx="620" cy="68" r="4.5"/>
+    <circle cx="810" cy="105" r="3.5"/><circle cx="1015" cy="80" r="4.5"/>
+  </g>
+  <line x1="880" y1="150" x2="1010" y2="112" stroke="#f5e3b3" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/>
+  <circle cx="1010" cy="112" r="5" fill="#f9ecc8"/>
+  <!-- Nube bajita en portada -->
+  <g transform="translate(740, 300)">
+    <ellipse cx="78" cy="48" rx="74" ry="30" fill="#f6f2e7" stroke="#d5cebe" stroke-width="3.5"/>
+    <circle cx="48" cy="30" r="30" fill="#f6f2e7"/><circle cx="90" cy="24" r="36" fill="#f6f2e7"/>
+    <circle cx="124" cy="40" r="24" fill="#f6f2e7"/>
+    <circle cx="66" cy="44" r="3.2" fill="#3a4c6b"/><circle cx="94" cy="44" r="3.2" fill="#3a4c6b"/>
+    <path d="M73 54 Q80 61 87 54" fill="none" stroke="#3a4c6b" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <path d="M0 495 Q360 440 720 495 T1200 475 L1200 675 L0 675 Z" fill="#21314a"/>
+  <!-- Marco de ventana y Tomás con linterna tenue -->
+  <rect x="0" y="618" width="1200" height="57" fill="#382d28"/>
+  <g transform="translate(310, 445)">
+    <circle cx="115" cy="82" r="78" fill="url(#p3glow)"/>
+    <circle cx="44" cy="40" r="26" fill="#ecc5a3"/>
+    <path d="M20 36 Q44 10 68 36" fill="#4f3728"/>
+    <rect x="22" y="66" width="44" height="108" rx="14" fill="#b87654"/>
+    <rect x="104" y="72" width="24" height="32" rx="6" fill="#f3d485" stroke="#9e7234" stroke-width="2.5"/>
+  </g>
+</svg>

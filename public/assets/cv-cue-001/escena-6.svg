@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escena 6: El cielo se abre hacia tonos claros y dorados">
+  <defs>
+    <linearGradient id="c1s6sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe0f2"/>
+      <stop offset="58%" stop-color="#f7e6bd"/>
+      <stop offset="100%" stop-color="#f4d89e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c1s6sky)"/>
+  <!-- Sol dorado abriendo el cielo -->
+  <circle cx="770" cy="185" r="78" fill="#f9d478"/>
+  <circle cx="770" cy="185" r="128" fill="#f9d478" opacity="0.28"/>
+  <!-- Nubes apartándose -->
+  <g fill="#fffaf0" opacity="0.82">
+    <ellipse cx="230" cy="145" rx="150" ry="40"/>
+    <ellipse cx="1015" cy="155" rx="130" ry="34"/>
+  </g>
+  <path d="M0 420 Q340 340 680 405 T1200 380 L1200 675 L0 675 Z" fill="#89a86c"/>
+  <path d="M0 495 Q420 440 820 490 T1200 470 L1200 675 L0 675 Z" fill="#6e9158"/>
+</svg>
